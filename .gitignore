@@ -1,0 +1,31 @@
+# =========================
+# Node modules
+# =========================
+node_modules/
+
+# =========================
+# Environment files
+# =========================
+.env
+
+# =========================
+# Firebase / Secret Keys
+# =========================
+serviceAccountKey.json
+**/serviceAccountKey.json
+
+# =========================
+# Uploads (User prescriptions etc.)
+# =========================
+uploads/
+**/uploads/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmpclaude-*

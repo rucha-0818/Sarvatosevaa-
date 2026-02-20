@@ -1,0 +1,50 @@
+.oos-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.oos-box {
+  background: #fff;
+  width: 90%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.oos-box h3 {
+  margin-bottom: 10px;
+}
+
+.oos-box p {
+  font-size: 14px;
+  color: #444;
+}
+
+.oos-actions {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-btn {
+  background: #25d366;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}

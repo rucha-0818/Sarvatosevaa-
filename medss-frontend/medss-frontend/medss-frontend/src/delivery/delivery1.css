@@ -1,0 +1,127 @@
+/* Turquoise gradient header (matches user dashboard) */
+.dd-header {
+  background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logout btn */
+.dd-logout {
+  background: #ff4d4f;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Whole container */
+.dd-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Profile card */
+.dd-profile {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Avatar */
+.dd-avatar {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(180deg, #00d2ff, #0072ff);
+  color: white;
+  font-size: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Section title */
+.dd-section-title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* No orders */
+.dd-no-orders {
+  background: #f0faff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: #0077a8;
+  border: 2px dashed #00b3ff;
+}
+
+/* Order cards */
+.dd-order-card {
+  background: white;
+  margin-bottom: 14px;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+/* Top of card */
+.dd-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Status chips */
+.dd-status {
+  padding: 5px 10px;
+  border-radius: 8px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.ASSIGNED { background: #fa8c16; }
+.ACCEPTED { background: #108ee9; }
+.PICKED { background: #722ed1; }
+.OUT_FOR_DELIVERY { background: #13c2c2; }
+.DELIVERED { background: #52c41a; }
+
+/* Buttons */
+.dd-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.dd-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #0072ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.dd-btn.reject { background: #ff4d4f; }
+.dd-btn.accept { background: #52c41a; }
+.dd-btn.delivered { background: #13c2c2; }
+
+.dd-loading {
+  text-align: center;
+  padding: 25px;
+}

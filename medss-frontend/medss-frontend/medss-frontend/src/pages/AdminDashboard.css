@@ -1,0 +1,234 @@
+/* ------------------------------
+   Admin Dashboard Main Layout
+------------------------------ */
+.admin-dashboard {
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+  font-family: "Inter", sans-serif;
+}
+
+/* ------------------------------
+   Header
+------------------------------ */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 14px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.09);
+}
+
+.admin-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.2s ease-in-out;
+}
+
+.logout-btn:hover {
+  background: #e63b3b;
+}
+
+/* ------------------------------
+   ⭐ Admin Navigation (New)
+------------------------------ */
+.admin-nav-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.admin-nav-btn {
+  padding: 8px 14px;
+  background: #007bff;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-nav-btn:hover {
+  background: #005fcc;
+}
+
+/* ------------------------------
+   Filters + Search
+------------------------------ */
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 14px 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.filter-dropdown {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d3d3d3;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5f6f7;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.search-bar input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+}
+
+.download-btn {
+  background: #0066ff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.download-btn:hover {
+  background: #0053cc;
+}
+
+/* ------------------------------
+   Logs Grid
+------------------------------ */
+.log-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.log-card {
+  background: white;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #ccc;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.log-type {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.log-time {
+  font-size: 13px;
+  color: #666;
+}
+
+.log-details {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 14px;
+}
+
+.view-prescription-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.view-prescription-link:hover {
+  text-decoration: underline;
+}
+
+.log-meta {
+  font-size: 14px;
+  color: #444;
+}
+
+.log-area {
+  color: #007bff;
+}
+
+/* ------------------------------
+   Log Color Coding
+------------------------------ */
+.log-create {
+  border-left-color: #4caf50;
+}
+
+.log-update {
+  border-left-color: #ff9800;
+}
+
+.log-delete {
+  border-left-color: #e53935;
+}
+
+.log-order {
+  border-left-color: #1565c0;
+}
+
+.log-accept {
+  border-left-color: #2e7d32;
+}
+
+.log-reject {
+  border-left-color: #c62828;
+}
+
+.log-medical {
+  border-left-color: #8e24aa;
+}
+
+/* ------------------------------
+   Text States
+------------------------------ */
+.loading-text,
+.no-results {
+  text-align: center;
+  padding: 20px;
+  font-size: 15px;
+  color: #666;
+}

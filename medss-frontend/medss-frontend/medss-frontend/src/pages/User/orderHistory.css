@@ -1,0 +1,29 @@
+.history-container {
+  padding: 20px;
+}
+
+.history-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+.hist-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.status-DELIVERED { background: #2ecc71; color: #fff; }
+.status-REJECTED { background: #e74c3c; color: #fff; }
+.status-OUT_FOR_DELIVERY { background: #f1c40f; }
+.status-PICKED { background: #3498db; color: #fff; }
+.status-ACCEPTED { background: #9b59b6; color: #fff; }

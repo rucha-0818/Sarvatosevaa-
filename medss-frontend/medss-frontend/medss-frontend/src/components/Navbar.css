@@ -1,0 +1,139 @@
+/* 🌐 Navbar - Full Width, Fixed, Glass Effect */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 12px 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Navbar when scrolled */
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo */
+.nav-logo img {
+  height: 50px;
+  width: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover img {
+  transform: scale(1.1);
+}
+
+/* Links */
+.navbar-links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar-links button {
+  background: none;
+  border: none;
+  color: #f1f1f1;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover underline effect */
+.navbar-links button::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #facc15, #00e5ff);
+  transition: width 0.3s ease;
+}
+
+.navbar-links button:hover {
+  color: #facc15;
+}
+
+.navbar-links button:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .navbar-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+/* ⭐ Address Bar Inside Navbar */
+.address-bar-mini {
+  display: flex;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.address-bar-mini:hover {
+  background: #ececec;
+}
+
+.gps-icon-mini {
+  font-size: 18px;
+  margin-right: 6px;
+  animation: glow 1.5s infinite;
+}
+
+@keyframes glow {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+.addr-wrap {
+  display: flex;
+  flex-direction: column;
+  line-height: 15px;
+}
+
+.deliver-mini {
+  font-size: 10px;
+  color: #777;
+}
+
+.addr-text-mini {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.arrow-mini {
+  margin-left: 6px;
+  font-size: 14px;
+  color: #666;
+}

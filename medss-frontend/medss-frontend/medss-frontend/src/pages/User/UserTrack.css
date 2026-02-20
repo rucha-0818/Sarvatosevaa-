@@ -1,0 +1,35 @@
+.tracking-header {
+  text-align: center;
+  background: #14b663;
+  color: white;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.driver-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  margin: 15px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.driver-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.driver-text {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.call-btn, .chat-btn {
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}

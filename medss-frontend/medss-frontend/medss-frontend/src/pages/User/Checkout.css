@@ -1,0 +1,33 @@
+.checkout {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+.pay-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  cursor: pointer;
+  background: #fff;
+  font-weight: 500;
+}
+
+.pay-option:hover {
+  border-color: #0aad7c;
+  background: #f0fffa;
+}
+
+.pay-option img {
+  width: 34px;
+  height: 34px;
+}
+
+.pay-option small {
+  margin-left: auto;
+  color: #555;
+}

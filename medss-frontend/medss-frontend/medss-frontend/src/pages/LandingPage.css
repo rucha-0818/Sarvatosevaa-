@@ -1,0 +1,225 @@
+/* 🌍 Reset and Global */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background: #f8fafc;
+}
+
+.landing-container {
+  font-family: "Poppins", sans-serif;
+  color: #1f2933;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🎬 Full Page Background Video */
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* Soft medical overlay */
+.page-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: -1;
+}
+
+/* 🏠 Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 100px 20px;
+}
+
+.hero-content {
+  max-width: 800px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-content .brand {
+  color: #0ea5a4; /* medical teal */
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* 🚀 CTA Button */
+.cta-button {
+  background: linear-gradient(90deg, #0ea5a4, #22c55e);
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 📘 About Section */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 40px;
+  margin: 100px auto;
+  text-align: center;
+  max-width: 1100px;
+
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  color: #0ea5a4;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  max-width: 800px;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #475569;
+}
+
+/* 💡 Why Section */
+.why-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 40px;
+  margin: 100px auto;
+  text-align: center;
+  max-width: 1200px;
+
+  background: #f1f5f9;
+  border-radius: 20px;
+}
+
+.why-section h2 {
+  font-size: 2.5rem;
+  color: #0ea5a4;
+  margin-bottom: 50px;
+}
+
+.why-cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.why-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 35px 25px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.why-card h3 {
+  font-size: 1.3rem;
+  color: #0ea5a4;
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+/* 🌍 Footer */
+.footer {
+  width: 100%;
+  background: #0f172a;
+  color: #e5e7eb;
+  padding: 25px 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* ✨ Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .about-section,
+  .why-section {
+    margin: 60px 15px;
+    padding: 70px 20px;
+  }
+
+  .why-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-card {
+    width: 90%;
+  }
+}

@@ -1,0 +1,32 @@
+/* AddToCartModal.css */
+.actm-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index: 9999;
+}
+.actm-modal {
+  background: #fff;
+  padding: 16px;
+  width: 480px;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+.actm-close {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+}
+.btn { /* reuse your app styles or keep minimal */
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.btn.primary { background: #00b894; color: #fff; border: 0; }
+.btn.ghost { background: transparent; border: 1px solid #ccc; }

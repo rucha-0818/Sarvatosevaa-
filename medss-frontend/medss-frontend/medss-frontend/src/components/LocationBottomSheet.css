@@ -1,0 +1,95 @@
+.sheet-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 9999;
+}
+
+.sheet {
+  width: 100%;
+  max-height: 88%;
+  background: #fff;
+  border-radius: 22px 22px 0 0;
+  padding: 20px;
+  overflow-y: auto;
+  animation: slideUp .25s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.sheet-close {
+  position: absolute;
+  left: 10px;
+  font-size: 22px;
+  border: none;
+  background: transparent;
+}
+
+.sheet-search input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.suggestions {
+  background: #fafafa;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.suggestion-item {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.sheet-option {
+  padding: 16px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.section-title {
+  margin-top: 20px;
+  color: #777;
+  font-size: 14px;
+}
+
+.address-card {
+  padding: 14px;
+  margin-top: 10px;
+  background: #fafafa;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-address {
+  font-size: 14px;
+  color: #555;
+}

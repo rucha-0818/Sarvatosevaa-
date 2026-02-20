@@ -1,0 +1,19 @@
+### Resolve Zone – INSIDE polygon
+POST http://localhost:5000/api/location/resolve-zone
+Content-Type: application/json
+
+{
+  "lat": 16.7045,
+  "lng": 74.2431
+}
+
+###
+
+### Resolve Zone – OUTSIDE all polygons
+POST http://localhost:5000/api/location/resolve-zone
+Content-Type: application/json
+
+{
+  "lat": 16.900000,
+  "lng": 74.900000
+}

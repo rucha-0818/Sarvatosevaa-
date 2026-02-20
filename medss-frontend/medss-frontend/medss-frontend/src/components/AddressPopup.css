@@ -1,0 +1,75 @@
+.addr-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.addr-sheet {
+  width: 90%;
+  max-width: 450px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  animation: popup 0.25s ease-out;
+}
+
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.close-btn {
+  font-size: 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.map-box {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #eee;
+  margin-bottom: 15px;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+.addr-box {
+  background: #f7f7f7;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.addr-text {
+  color: #444;
+}
+
+.save-btn {
+  width: 100%;
+  background: #06c167;
+  color: white;
+  font-size: 17px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@keyframes popup {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

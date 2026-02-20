@@ -1,0 +1,18 @@
+.tracking-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tracking-header {
+  padding: 15px;
+  background: #1c9c4d;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+}
+
+.map-box {
+  flex: 1;
+  width: 100%;
+}
